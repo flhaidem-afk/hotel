@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="SOUTGRAND INT'L HOTEL - Experience luxury beyond expectations in Lagos, Nigeria. Five-star hospitality, world-class amenities, and unforgettable comfort.">
+    <meta name="keywords" content="luxury hotel, five star hotel, Lagos hotel, Nigeria hotel, premium accommodation, SOUTGRAND">
+    <meta name="author" content="SOUTGRAND INT'L HOTEL">
+    <meta name="theme-color" content="#0E4A7B">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="SOUTGRAND INT'L HOTEL | Luxury Beyond Expectations">
+    <meta property="og:description" content="Experience world-class five-star hospitality in the heart of Lagos, Nigeria.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_NG">
+
+    <title>SOUTGRAND INT'L HOTEL | Luxury Beyond Expectations</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+<base target="_blank">
+</head>
+<body>
+
+    <!-- ============================================ -->
+    <!-- LOADING SCREEN                               -->
+    <!-- ============================================ -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-logo">
+                <span class="loading-icon"><i class="fas fa-hotel"></i></span>
+                <span class="loading-name">SOUTGRAND</span>
+                <span class="loading-sub">INT'L HOTEL</span>
+            </div>
+            <div class="loading-bar-container">
+                <div class="loading-bar"></div>
+            </div>
+            <p class="loading-text">Preparing Your Luxury Experience</p>
+        </div>
+    </div>
+
+    <!-- ============================================ -->
+    <!-- SCROLL PROGRESS BAR                          -->
+    <!-- ============================================ -->
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <!-- ============================================ -->
+    <!-- STICKY NAVIGATION                            -->
+    <!-- ============================================ -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">
+                <span class="logo-icon"><i class="fas fa-hotel"></i></span>
+                <div class="logo-text-group">
+                    <span class="logo-text">SOUTGRAND</span>
+                    <span class="logo-sub">INT'L HOTEL</span>
+                </div>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                    <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                    <li><a href="#rooms" class="nav-link" data-section="rooms">Rooms</a></li>
+                    <li><a href="#facilities" class="nav-link" data-section="facilities">Facilities</a></li>
+                    <li><a href="#restaurant" class="nav-link" data-section="restaurant">Restaurant</a></li>
+                    <li><a href="#gallery" class="nav-link" data-section="gallery">Gallery</a></li>
+                    <li><a href="#testimonials" class="nav-link" data-section="testimonials">Reviews</a></li>
+                    <li><a href="#booking" class="nav-link" data-section="booking">Book Now</a></li>
+                    <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <a href="#booking" class="nav-cta btn-primary">Book a Room</a>
+
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu-overlay" id="mobile-menu-overlay"></div>
+
+    <!-- ============================================ -->
+    <!-- HERO SECTION                                 -->
+    <!-- ============================================ -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i class="fas fa-star"></i>
+                <span>Five-Star Luxury Hotel</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="hero-line">Experience</span>
+                <span class="hero-line">Luxury Beyond</span>
+                <span class="hero-line">Expectations</span>
+            </h1>
+            <p class="hero-description">
+                Welcome to SOUTGRAND INT'L HOTEL — one of Lagos' premier destinations 
+                for comfort, hospitality, and elegance. Where every moment is crafted 
+                to exceed your expectations.
+            </p>
+            <div class="hero-buttons">
+                <a href="#booking" class="btn-primary btn-ripple">
+                    <span>Book a Room</span>
+                    <i class="fas fa-calendar-check"></i>
+                </a>
+                <a href="#rooms" class="btn-outline">
+                    <span>Explore Rooms</span>
+                    <i class="fas fa-bed"></i>
+                </a>
+            </div>
+        </div>
+        <div class="hero-floating-elements">
+            <div class="floating-element fe-1"><i class="fas fa-star"></i></div>
+            <div class="floating-element fe-2"><i class="fas fa-gem"></i></div>
+            <div class="floating-element fe-3"><i class="fas fa-crown"></i></div>
+            <div class="floating-element fe-4"><i class="fas fa-moon"></i></div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span class="scroll-text">Scroll Down</span>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- ABOUT SECTION                                -->
+    <!-- ============================================ -->
+    <section class="about section-padding" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-wrapper reveal-left">
+                    <div class="about-image-frame">
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80" 
+                             alt="SOUTGRAND INT'L HOTEL Luxury Lobby" 
+                             class="about-image" 
+                             loading="lazy">
+                        <div class="about-image-badge">
+                            <span class="badge-number">15+</span>
+                            <span class="badge-text">Years of<br>Excellence</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-content reveal-right">
+                    <div class="section-tag">
+                        <span class="tag-line"></span>
+                        <span class="tag-text">About Us</span>
+                    </div>
+                    <h2 class="section-title">A Legacy of<br>Luxury &amp; Hospitality</h2>
+                    <p class="about-text">
+                        Nestled in the vibrant heart of Lagos, SOUTGRAND INT'L HOTEL stands as 
+                        a beacon of refined elegance and world-class service. Since our establishment, 
+                        we have dedicated ourselves to creating unforgettable experiences for every guest 
+                        who walks through our doors.
+                    </p>
+                    <p class="about-text">
+                        Our mission is to redefine hospitality in Nigeria by blending international 
+                        standards with authentic African warmth. Our vision is to be the most sought-after 
+                        luxury destination in West Africa, where comfort meets sophistication.
+                    </p>
+
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="20">0</span>
+                            <span class="stat-label">Luxury Rooms</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="5000">0</span>
+                            <span class="stat-label">Happy Guests</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="24">0</span>
+                            <span class="stat-label">/7 Service</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number" data-count="5">0</span>
+                            <span class="stat-label">-Star Rating</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- ROOMS SECTION                                -->
+    <!-- ============================================ -->
+    <section class="rooms section-padding" id="rooms">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <div class="section-tag center">
+                    <span class="tag-line"></span>
+                    <span class="tag-text">Our Accommodations</span>
+                    <span class="tag-line"></span>
+                </div>
+                <h2 class="section-title">Luxury Rooms &amp;<br>Suites</h2>
+                <p class="section-subtitle">Experience comfort and elegance in every room</p>
+            </div>
+
+            <div class="rooms-grid">
+                <!-- Standard Room -->
+                <div class="room-card reveal-up" data-delay="0">
+                    <div class="room-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&q=80" 
+                             alt="Standard Room at SOUTGRAND" 
+                             class="room-image" 
+                             loading="lazy">
+                        <div class="room-price">
+                            <span class="price-amount">₦45,000</span>
+                            <span class="price-unit">/night</span>
+                        </div>
+                    </div>
+                    <div class="room-info">
+                        <h3 class="room-name">Standard Room</h3>
+                        <p class="room-desc">Comfortable and well-appointed room perfect for business and leisure travelers seeking quality accommodation.</p>
+                        <ul class="room-features">
+                            <li><i class="fas fa-bed"></i> King Size Bed</li>
+                            <li><i class="fas fa-wifi"></i> Free WiFi</li>
+                            <li><i class="fas fa-tv"></i> Smart TV</li>
+                            <li><i class="fas fa-snowflake"></i> Air Conditioning</li>
+                        </ul>
+                        <a href="#booking" class="btn-primary btn-small btn-ripple">Book Now</a>
+                    </div>
+                </div>
+
+                <!-- Deluxe Room -->
+                <div class="room-card reveal-up" data-delay="150">
+                    <div class="room-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=600&q=80" 
+                             alt="Deluxe Room at SOUTGRAND" 
+                             class="room-image" 
+                             loading="lazy">
+                        <div class="room-price">
+                            <span class="price-amount">₦75,000</span>
+                            <span class="price-unit">/night</span>
+                        </div>
+                    </div>
+                    <div class="room-info">
+                        <h3 class="room-name">Deluxe Room</h3>
+                        <p class="room-desc">Spacious luxury room with premium furnishings and stunning city views for an elevated stay experience.</p>
+                        <ul class="room-features">
+                            <li><i class="fas fa-bed"></i> King Size Bed</li>
+                            <li><i class="fas fa-wifi"></i> Free WiFi</li>
+                            <li><i class="fas fa-mug-hot"></i> Mini Bar</li>
+                            <li><i class="fas fa-city"></i> City View</li>
+                        </ul>
+                        <a href="#booking" class="btn-primary btn-small btn-ripple">Book Now</a>
+                    </div>
+                </div>
+
+                <!-- Executive Suite -->
+                <div class="room-card reveal-up" data-delay="300">
+                    <div class="room-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=600&q=80" 
+                             alt="Executive Suite at SOUTGRAND" 
+                             class="room-image" 
+                             loading="lazy">
+                        <div class="room-price">
+                            <span class="price-amount">₦120,000</span>
+                            <span class="price-unit">/night</span>
+                        </div>
+                    </div>
+                    <div class="room-info">
+                        <h3 class="room-name">Executive Suite</h3>
+                        <p class="room-desc">Elegant suite with separate living area, premium amenities, and personalized concierge service.</p>
+                        <ul class="room-features">
+                            <li><i class="fas fa-bed"></i> King Size Bed</li>
+                            <li><i class="fas fa-couch"></i> Living Area</li>
+                            <li><i class="fas fa-concierge-bell"></i> Concierge</li>
+                            <li><i class="fas fa-bath"></i> Jacuzzi</li>
+                        </ul>
+                        <a href="#booking" class="btn-primary btn-small btn-ripple">Book Now</a>
+                    </div>
+                </div>
+
+                <!-- Presidential Suite -->
+                <div class="room-card featured reveal-up" data-delay="450">
+                    <div class="room-badge">Premium</div>
+                    <div class="room-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600&q=80" 
+                             alt="Presidential Suite at SOUTGRAND" 
+                             class="room-image" 
+                             loading="lazy">
+                        <div class="room-price">
+                            <span class="price-amount">₦250,000</span>
+                            <span class="price-unit">/night</span>
+                        </div>
+                    </div>
+                    <div class="room-info">
+                        <h3 class="room-name">Presidential Suite</h3>
+                        <p class="room-desc">The pinnacle of luxury. Expansive suite with panoramic views, private dining, and butler service.</p>
+                        <ul class="room-features">
+                            <li><i class="fas fa-bed"></i> King Size Bed</li>
+                            <li><i class="fas fa-utensils"></i> Private Dining</li>
+                            <li><i class="fas fa-user-tie"></i> Butler Service</li>
+                            <li><i class="fas fa-spa"></i> In-Room Spa</li>
+                        </ul>
+                        <a href="#booking" class="btn-primary btn-small btn-ripple">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- FACILITIES SECTION                           -->
+    <!-- ============================================ -->
+    <section class="facilities section-padding" id="facilities">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <div class="section-tag center">
+                    <span class="tag-line"></span>
+                    <span class="tag-text">World-Class Amenities</span>
+                    <span class="tag-line"></span>
+                </div>
+                <h2 class="section-title">Our Premium<br>Facilities</h2>
+                <p class="section-subtitle">Everything you need for a perfect stay</p>
+            </div>
+
+            <div class="facilities-grid">
+                <div class="facility-card reveal-up" data-delay="0">
+                    <div class="facility-icon"><i class="fas fa-swimming-pool"></i></div>
+                    <h3>Swimming Pool</h3>
+                    <p>Olympic-sized pool with poolside bar and lounge area</p>
+                </div>
+                <div class="facility-card reveal-up" data-delay="80">
+                    <div class="facility-icon"><i class="fas fa-users"></i></div>
+                    <h3>Conference Hall</h3>
+                    <p>State-of-the-art meeting and event spaces</p>
+                </div>
+                <div class="facility-card reveal-up" data-delay="160">
+                    <div class="facility-icon"><i class="fas fa-utensils"></i></div>
+                    <h3>Restaurant</h3>
+                    <p>World-class dining with local and international cuisine</p>
+                </div>
+                <div class="facility-card reveal-up" data-delay="240">
+                    <div class="facility-icon"><i class="fas fa-wifi"></i></div>
+                    <h3>Free WiFi</h3>
+                    <p>High-speed internet throughout the property</p>
+                </div>
+                <div class="facility-card reveal-up" data-delay="0">
+                    <div class="facility-icon"><i class="fas fa-plane"></i></div>
+                    <h3>Airport Pickup</h3>
+                    <p>Complimentary luxury airport transfers</p>
+                </div>
+                <div class="facility-card reveal-up" data-delay="80">
+                    <div class="facility-icon"><i class="fas fa-dumbbell"></i></div>
+                    <h3>Gym</h3>
+                    <p>Fully equipped fitness center with personal trainers</p>
+                </div>
+                <div class="facility-card reveal-up" data-delay="160">
+                    <div class="facility-icon"><i class="fas fa-tshirt"></i></div>
+                    <h3>Laundry</h3>
+                    <p>Same-day laundry and dry cleaning services</p>
+                </div>
+                <div class="facility-card reveal-up" data-delay="240">
+                    <div class="facility-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>24-Hour Security</h3>
+                    <p>Round-the-clock security and surveillance</p>
+                </div>
+                <div class="facility-card reveal-up" data-delay="0">
+                    <div class="facility-icon"><i class="fas fa-concierge-bell"></i></div>
+                    <h3>Room Service</h3>
+                    <p>24/7 in-room dining and concierge assistance</p>
+                </div>
+                <div class="facility-card reveal-up" data-delay="80">
+                    <div class="facility-icon"><i class="fas fa-spa"></i></div>
+                    <h3>Spa</h3>
+                    <p>Rejuvenating spa treatments and wellness therapies</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- RESTAURANT SECTION                           -->
+    <!-- ============================================ -->
+    <section class="restaurant section-padding" id="restaurant">
+        <div class="container">
+            <div class="restaurant-grid">
+                <div class="restaurant-content reveal-left">
+                    <div class="section-tag">
+                        <span class="tag-line"></span>
+                        <span class="tag-text">Fine Dining</span>
+                    </div>
+                    <h2 class="section-title">A Culinary<br>Journey</h2>
+                    <p class="restaurant-text">
+                        Indulge in an extraordinary dining experience at SOUTGRAND's signature restaurant. 
+                        Our award-winning chefs craft exquisite dishes that blend international flavors 
+                        with authentic Nigerian cuisine, using only the freshest locally-sourced ingredients.
+                    </p>
+                    <p class="restaurant-text">
+                        From a lavish breakfast buffet to an intimate candlelit dinner, every meal is 
+                        designed to delight your senses and create lasting memories.
+                    </p>
+
+                    <div class="meal-times">
+                        <div class="meal-item">
+                            <i class="fas fa-sun"></i>
+                            <div>
+                                <span class="meal-name">Breakfast</span>
+                                <span class="meal-time">6:30 AM – 10:30 AM</span>
+                            </div>
+                        </div>
+                        <div class="meal-item">
+                            <i class="fas fa-cloud-sun"></i>
+                            <div>
+                                <span class="meal-name">Lunch</span>
+                                <span class="meal-time">12:00 PM – 3:00 PM</span>
+                            </div>
+                        </div>
+                        <div class="meal-item">
+                            <i class="fas fa-moon"></i>
+                            <div>
+                                <span class="meal-name">Dinner</span>
+                                <span class="meal-time">6:00 PM – 11:00 PM</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="#booking" class="btn-primary btn-ripple">
+                        <span>Reserve a Table</span>
+                        <i class="fas fa-utensils"></i>
+                    </a>
+                </div>
+
+                <div class="restaurant-image-wrapper reveal-right">
+                    <div class="restaurant-image-frame">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" 
+                             alt="SOUTGRAND Restaurant Fine Dining" 
+                             class="restaurant-image" 
+                             loading="lazy">
+                    </div>
+                    <div class="restaurant-accent-image">
+                        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=400&q=80" 
+                             alt="Gourmet Dish" 
+                             loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- GALLERY SECTION                              -->
+    <!-- ============================================ -->
+    <section class="gallery section-padding" id="gallery">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <div class="section-tag center">
+                    <span class="tag-line"></span>
+                    <span class="tag-text">Our Gallery</span>
+                    <span class="tag-line"></span>
+                </div>
+                <h2 class="section-title">Glimpses of<br>Luxury</h2>
+            </div>
+
+            <div class="gallery-grid">
+                <div class="gallery-item reveal-scale" data-delay="0">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&q=80" 
+                         alt="Hotel Exterior" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item reveal-scale" data-delay="80">
+                    <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600&q=80" 
+                         alt="Luxury Suite" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item reveal-scale" data-delay="160">
+                    <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&q=80" 
+                         alt="Hotel Pool" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item reveal-scale" data-delay="240">
+                    <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=600&q=80" 
+                         alt="Hotel Lobby" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item reveal-scale" data-delay="0">
+                    <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=600&q=80" 
+                         alt="Resort View" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item reveal-scale" data-delay="80">
+                    <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=600&q=80" 
+                         alt="Hotel Interior" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item reveal-scale" data-delay="160">
+                    <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?w=600&q=80" 
+                         alt="Hotel Room" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item reveal-scale" data-delay="240">
+                    <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=600&q=80" 
+                         alt="Hotel Reception" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item reveal-scale" data-delay="0">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80" 
+                         alt="Dining Area" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item reveal-scale" data-delay="80">
+                    <img src="https://images.unsplash.com/photo-1602002418082-a4443e081dd1?w=600&q=80" 
+                         alt="Spa Area" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item reveal-scale" data-delay="160">
+                    <img src="https://images.unsplash.com/photo-1571003123894-1f0594d2b5d9?w=600&q=80" 
+                         alt="Hotel Bar" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-item reveal-scale" data-delay="240">
+                    <img src="https://images.unsplash.com/photo-1596436889106-be35e843f974?w=600&q=80" 
+                         alt="Conference Room" class="gallery-img" loading="lazy">
+                    <div class="gallery-overlay"><i class="fas fa-expand"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Close lightbox"><i class="fas fa-times"></i></button>
+        <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous image"><i class="fas fa-chevron-left"></i></button>
+        <div class="lightbox-content"><img src="" alt="Gallery image" class="lightbox-img" id="lightbox-img"></div>
+        <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next image"><i class="fas fa-chevron-right"></i></button>
+        <div class="lightbox-counter" id="lightbox-counter">1 / 12</div>
+    </div>
+
+    <!-- ============================================ -->
+    <!-- TESTIMONIALS SECTION                         -->
+    <!-- ============================================ -->
+    <section class="testimonials section-padding" id="testimonials">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <div class="section-tag center">
+                    <span class="tag-line"></span>
+                    <span class="tag-text">Guest Reviews</span>
+                    <span class="tag-line"></span>
+                </div>
+                <h2 class="section-title">What Our Guests<br>Say</h2>
+            </div>
+
+            <div class="testimonials-slider" id="testimonials-slider">
+                <div class="testimonials-track" id="testimonials-track">
+                    <!-- Testimonial 1 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="testimonial-text">"SOUTGRAND exceeded every expectation. The Presidential Suite was absolutely magnificent, and the staff treated us like royalty. Best hotel experience in Nigeria by far."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Guest" class="testimonial-avatar" loading="lazy">
+                            <div class="testimonial-info">
+                                <h4>Chief Adebayo Johnson</h4>
+                                <p><i class="fas fa-map-marker-alt"></i> Lagos, Nigeria</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 2 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="testimonial-text">"As a frequent business traveler, I've stayed in hotels across Africa and Europe. SOUTGRAND rivals the best of them. The conference facilities are world-class and the food is exceptional."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&q=80" alt="Guest" class="testimonial-avatar" loading="lazy">
+                            <div class="testimonial-info">
+                                <h4>Dr. Michael Okafor</h4>
+                                <p><i class="fas fa-map-marker-alt"></i> Abuja, Nigeria</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 3 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="testimonial-text">"We celebrated our anniversary here and it was magical. The spa treatments were divine, the dinner was unforgettable, and the room service was impeccable. We'll definitely return."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&q=80" alt="Guest" class="testimonial-avatar" loading="lazy">
+                            <div class="testimonial-info">
+                                <h4>Mrs. Fatima Bello</h4>
+                                <p><i class="fas fa-map-marker-alt"></i> Kano, Nigeria</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 4 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="testimonial-text">"I brought my family for a weekend getaway and SOUTGRAND made it perfect. The kids loved the pool, my wife enjoyed the spa, and I appreciated the gym. Truly a five-star experience."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Guest" class="testimonial-avatar" loading="lazy">
+                            <div class="testimonial-info">
+                                <h4>Engineer Chukwu Emeka</h4>
+                                <p><i class="fas fa-map-marker-alt"></i> Port Harcourt, Nigeria</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Testimonial 5 -->
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        <p class="testimonial-text">"From the moment I arrived, I felt at home. The concierge arranged everything perfectly — airport pickup, city tours, restaurant reservations. SOUTGRAND is hospitality at its finest."</p>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=100&q=80" alt="Guest" class="testimonial-avatar" loading="lazy">
+                            <div class="testimonial-info">
+                                <h4>Mr. David Williams</h4>
+                                <p><i class="fas fa-map-marker-alt"></i> London, United Kingdom</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="slider-controls">
+                    <button class="slider-btn slider-prev" id="slider-prev" aria-label="Previous testimonial"><i class="fas fa-chevron-left"></i></button>
+                    <div class="slider-dots" id="slider-dots">
+                        <button class="slider-dot active" data-index="0" aria-label="Go to slide 1"></button>
+                        <button class="slider-dot" data-index="1" aria-label="Go to slide 2"></button>
+                        <button class="slider-dot" data-index="2" aria-label="Go to slide 3"></button>
+                        <button class="slider-dot" data-index="3" aria-label="Go to slide 4"></button>
+                        <button class="slider-dot" data-index="4" aria-label="Go to slide 5"></button>
+                    </div>
+                    <button class="slider-btn slider-next" id="slider-next" aria-label="Next testimonial"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- BOOKING SECTION                              -->
+    <!-- ============================================ -->
+    <section class="booking section-padding" id="booking">
+        <div class="container">
+            <div class="booking-grid">
+                <div class="booking-info reveal-left">
+                    <div class="section-tag">
+                        <span class="tag-line"></span>
+                        <span class="tag-text">Reserve Your Stay</span>
+                    </div>
+                    <h2 class="section-title">Book Your<br>Reservation</h2>
+                    <p class="booking-desc">Ready to experience luxury? Reserve your room today and let us create an unforgettable stay for you at SOUTGRAND INT'L HOTEL.</p>
+
+                    <div class="booking-features">
+                        <div class="booking-feature"><i class="fas fa-check-circle"></i><span>Instant Confirmation</span></div>
+                        <div class="booking-feature"><i class="fas fa-check-circle"></i><span>Free Cancellation</span></div>
+                        <div class="booking-feature"><i class="fas fa-check-circle"></i><span>Best Price Guarantee</span></div>
+                        <div class="booking-feature"><i class="fas fa-check-circle"></i><span>Secure Booking</span></div>
+                    </div>
+
+                    <div class="booking-contact-card">
+                        <div class="bcc-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div class="bcc-info">
+                            <span class="bcc-label">Need Help?</span>
+                            <a href="tel:+2348012345678" class="bcc-value">+234 801 234 5678</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="booking-form-wrapper reveal-right">
+                    <form class="booking-form" id="booking-form" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="booking-name">Full Name <span class="required">*</span></label>
+                                <input type="text" id="booking-name" name="name" placeholder="John Doe" required>
+                                <span class="form-error" id="error-name"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="booking-email">Email Address <span class="required">*</span></label>
+                                <input type="email" id="booking-email" name="email" placeholder="john@example.com" required>
+                                <span class="form-error" id="error-email"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="booking-phone">Phone Number <span class="required">*</span></label>
+                            <input type="tel" id="booking-phone" name="phone" placeholder="+234 801 234 5678" required>
+                            <span class="form-error" id="error-phone"></span>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="booking-checkin">Check-in Date <span class="required">*</span></label>
+                                <input type="date" id="booking-checkin" name="checkin" required>
+                                <span class="form-error" id="error-checkin"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="booking-checkout">Check-out Date <span class="required">*</span></label>
+                                <input type="date" id="booking-checkout" name="checkout" required>
+                                <span class="form-error" id="error-checkout"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="booking-guests">Number of Guests <span class="required">*</span></label>
+                                <select id="booking-guests" name="guests" required>
+                                    <option value="" disabled selected>Select guests</option>
+                                    <option value="1">1 Guest</option>
+                                    <option value="2">2 Guests</option>
+                                    <option value="3">3 Guests</option>
+                                    <option value="4">4 Guests</option>
+                                    <option value="5+">5+ Guests</option>
+                                </select>
+                                <span class="form-error" id="error-guests"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="booking-room">Room Type <span class="required">*</span></label>
+                                <select id="booking-room" name="room" required>
+                                    <option value="" disabled selected>Select room</option>
+                                    <option value="standard">Standard Room — ₦45,000/night</option>
+                                    <option value="deluxe">Deluxe Room — ₦75,000/night</option>
+                                    <option value="executive">Executive Suite — ₦120,000/night</option>
+                                    <option value="presidential">Presidential Suite — ₦250,000/night</option>
+                                </select>
+                                <span class="form-error" id="error-room"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="booking-requests">Special Requests</label>
+                            <textarea id="booking-requests" name="requests" rows="3" placeholder="Any special requests or preferences..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primary btn-submit btn-ripple" id="booking-submit">
+                            <span>Book Reservation</span>
+                            <i class="fas fa-calendar-check"></i>
+                        </button>
+                    </form>
+
+                    <div class="form-success" id="booking-success">
+                        <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+                        <h3>Reservation Confirmed!</h3>
+                        <p>Thank you for choosing SOUTGRAND INT'L HOTEL. We've sent a confirmation to your email. We look forward to welcoming you!</p>
+                        <button class="btn-outline" id="booking-reset">Book Another Stay</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- CONTACT SECTION                              -->
+    <!-- ============================================ -->
+    <section class="contact section-padding" id="contact">
+        <div class="container">
+            <div class="section-header reveal-up">
+                <div class="section-tag center">
+                    <span class="tag-line"></span>
+                    <span class="tag-text">Get In Touch</span>
+                    <span class="tag-line"></span>
+                </div>
+                <h2 class="section-title">Visit Us in<br>Lagos</h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-info-col reveal-left">
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <h4>Address</h4>
+                        <p>123 Victoria Island Road<br>Lagos, Nigeria</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                        <h4>Phone</h4>
+                        <a href="tel:+2348012345678">+234 801 234 5678</a>
+                        <a href="tel:+2348098765432">+234 809 876 5432</a>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <h4>Email</h4>
+                        <a href="mailto:reservations@soutgrand.com">reservations@soutgrand.com</a>
+                        <a href="mailto:info@soutgrand.com">info@soutgrand.com</a>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon"><i class="far fa-clock"></i></div>
+                        <h4>Business Hours</h4>
+                        <p>Front Desk: 24/7<br>Restaurant: 6:30 AM – 11:00 PM<br>Spa: 8:00 AM – 9:00 PM</p>
+                    </div>
+                </div>
+
+                <div class="contact-map reveal-scale">
+                    <div class="map-placeholder">
+                        <i class="fas fa-map-marked-alt"></i>
+                        <p>Interactive Map</p>
+                        <span>123 Victoria Island Road, Lagos, Nigeria</span>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper reveal-right">
+                    <h3 class="contact-form-title">Send Us a Message</h3>
+                    <form class="contact-form" id="contact-form" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="contact-name">Your Name <span class="required">*</span></label>
+                                <input type="text" id="contact-name" name="name" placeholder="John Doe" required>
+                                <span class="form-error" id="contact-error-name"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-email">Email <span class="required">*</span></label>
+                                <input type="email" id="contact-email" name="email" placeholder="john@example.com" required>
+                                <span class="form-error" id="contact-error-email"></span>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-subject">Subject</label>
+                            <input type="text" id="contact-subject" name="subject" placeholder="How can we help?">
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Message <span class="required">*</span></label>
+                            <textarea id="contact-message" name="message" rows="4" placeholder="Tell us what's on your mind..." required></textarea>
+                            <span class="form-error" id="contact-error-message"></span>
+                        </div>
+                        <button type="submit" class="btn-primary btn-submit btn-ripple" id="contact-submit">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+
+                    <div class="form-success" id="contact-success">
+                        <div class="success-icon"><i class="fas fa-check-circle"></i></div>
+                        <h3>Message Sent!</h3>
+                        <p>Thank you for reaching out. We'll get back to you within 24 hours.</p>
+                        <button class="btn-outline" id="contact-reset">Send Another</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!-- FOOTER                                       -->
+    <!-- ============================================ -->
+    <footer class="footer" id="footer">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-brand">
+                        <a href="#" class="footer-logo">
+                            <span class="logo-icon"><i class="fas fa-hotel"></i></span>
+                            <div class="logo-text-group">
+                                <span class="logo-text">SOUTGRAND</span>
+                                <span class="logo-sub">INT'L HOTEL</span>
+                            </div>
+                        </a>
+                        <p class="footer-desc">Experience luxury beyond expectations at SOUTGRAND INT'L HOTEL — Lagos' premier five-star destination for comfort, elegance, and world-class hospitality.</p>
+                        <div class="footer-social">
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-links-col">
+                        <h4 class="footer-heading">Quick Links</h4>
+                        <ul class="footer-links">
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#rooms">Rooms &amp; Suites</a></li>
+                            <li><a href="#facilities">Facilities</a></li>
+                            <li><a href="#restaurant">Restaurant</a></li>
+                            <li><a href="#gallery">Gallery</a></li>
+                            <li><a href="#booking">Book Now</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-links-col">
+                        <h4 class="footer-heading">Services</h4>
+                        <ul class="footer-links">
+                            <li><a href="#rooms">Room Booking</a></li>
+                            <li><a href="#restaurant">Restaurant &amp; Bar</a></li>
+                            <li><a href="#facilities">Conference Hall</a></li>
+                            <li><a href="#facilities">Spa &amp; Wellness</a></li>
+                            <li><a href="#facilities">Airport Pickup</a></li>
+                            <li><a href="#facilities">Room Service</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-newsletter">
+                        <h4 class="footer-heading">Newsletter</h4>
+                        <p class="newsletter-desc">Subscribe for exclusive offers and updates.</p>
+                        <form class="newsletter-form" id="newsletter-form">
+                            <input type="email" placeholder="Your email address" required>
+                            <button type="submit" class="btn-newsletter" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container">
+                <div class="footer-bottom-content">
+                    <p class="copyright">&copy; 2024 SOUTGRAND INT'L HOTEL. All Rights Reserved.</p>
+                    <div class="footer-legal">
+                        <a href="#">Privacy Policy</a>
+                        <span class="divider">|</span>
+                        <a href="#">Terms of Service</a>
+                        <span class="divider">|</span>
+                        <a href="#">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================ -->
+    <!-- BACK TO TOP BUTTON                           -->
+    <!-- ============================================ -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- ============================================ -->
+    <!-- JAVASCRIPT                                   -->
+    <!-- ============================================ -->
+    <script src="script.js"></script>
+</body>
+</html>
